@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: 
+Sitemap: https://prachifixtures.com/sitemap.xml
